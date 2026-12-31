@@ -1,6 +1,6 @@
 {
   "name": "nuvies",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Discover interactive works and create private, credited versions in Nuvies Studio.",
   "author": {
     "name": "Diego ZoracKy",
@@ -99,7 +99,7 @@
         "commerce_description": "No products, payments or transactions."
       },
       "publication": {
-        "release_notes": "Connect a creator account with OAuth. Extend a published work, edit files and inspect private previews. The creator controls publishing and source sharing in Studio."
+        "release_notes": "The original Nuvies endpoint now supports OAuth for creators. Extend a published work, edit files and inspect private previews. The creator controls publishing and source sharing in Studio."
       }
     }
   },

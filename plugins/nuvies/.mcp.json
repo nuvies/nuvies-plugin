@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "nuvies": {
-      "url": "https://nuvies.tv/mcp/studio",
+      "url": "https://nuvies.tv/mcp",
       "extensions": {
         "com.openai": {
           "auth": {

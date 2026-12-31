@@ -27,11 +27,11 @@ The Claude client keeps the original Nuvies Explorer identifier. All clients use
 
 ### Cursor and other MCP clients
 
-Use Streamable HTTP with https://nuvies.tv/mcp/studio and a client that supports OAuth with PKCE and dynamic client registration.
+Use Streamable HTTP with https://nuvies.tv/mcp and a client that supports OAuth with PKCE and dynamic client registration.
 
 ## Connecting
 
-Install the plugin in your client or connect the Streamable HTTP server at https://nuvies.tv/mcp/studio with OAuth. One connection is enough. Check the client and the redirect destination on nuvies.tv before allowing access. Use the creator account associated with the project. You can revoke a grant at https://nuvies.tv/studio?agents. Never paste credentials in a prompt.
+Install the plugin in your client or connect the Streamable HTTP server at https://nuvies.tv/mcp with OAuth. One connection is enough. Check the client and the redirect destination on nuvies.tv before allowing access. Use the creator account associated with the project. You can revoke a grant at https://nuvies.tv/studio?agents. Never paste credentials in a prompt.
 
 You can read, edit and test projects privately. Studio requests a separate confirmation for publication, removal and source sharing. New original versions start closed. In Creator studio, choose Allow extensions on a published original you own. Only do this if you can authorize reuse of every included file. Turning access off stops new extensions. Copies already downloaded and existing publications remain.
 
