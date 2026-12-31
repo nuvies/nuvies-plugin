@@ -20,7 +20,7 @@ Pick one client. If you already connected the public catalog directly, use just 
 ### Claude Code
 
     claude plugin marketplace add nuvies/nuvies-plugin
-    claude plugin install nuvies@nuvies-catalog
+    claude plugin install nuvies-explorer@nuvies-catalog
 
 ### Codex CLI
 
