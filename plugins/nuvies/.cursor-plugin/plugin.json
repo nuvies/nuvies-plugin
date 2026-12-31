@@ -13,7 +13,8 @@
     "webxr",
     "creativity"
   ],
-  "license": "UNLICENSED",
+  "repository": "https://github.com/nuvies/nuvies-plugin",
+  "license": "MIT",
   "displayName": "Nuvies",
   "logo": "./assets/nuvies.svg",
   "skills": "./skills/",

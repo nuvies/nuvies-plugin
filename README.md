@@ -13,6 +13,26 @@ Find interactive web experiences by what you want to do. Pause a rocket launch, 
 
 The public catalog is available at https://nuvies.tv/mcp over Streamable HTTP. Add this address in a compatible MCP client. No key, sign-in or installation script is needed. The plugin bundle adds two skills for discovery and package preparation. Use the plugin folder at plugins/nuvies in the marketplace repository. See [installation and examples](https://nuvies.tv/plugin/).
 
+## Install from GitHub
+
+Pick one client. If you already connected the public catalog directly, use just one connection to avoid duplicate tools.
+
+### Claude Code
+
+    claude plugin marketplace add nuvies/nuvies-plugin
+    claude plugin install nuvies@nuvies-catalog
+
+### Codex CLI
+
+    codex plugin marketplace add nuvies/nuvies-plugin
+    codex plugin add nuvies@nuvies-catalog
+
+Start a new session and ask, “Which Nuvies support VR?”
+
+### Cursor
+
+Use the [Streamable HTTP configuration](https://nuvies.tv/plugin/) to connect the public catalog directly.
+
 ## What it can do
 
 - **search_nuvies** finds public works by topic, interaction, creator, device and support for extensions.

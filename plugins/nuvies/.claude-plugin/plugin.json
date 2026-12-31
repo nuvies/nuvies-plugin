@@ -14,7 +14,8 @@
     "webxr",
     "creativity"
   ],
-  "license": "UNLICENSED",
+  "repository": "https://github.com/nuvies/nuvies-plugin",
+  "license": "MIT",
   "privacyPolicyUrl": "https://nuvies.tv/plugin/privacy/",
   "icon": "./.claude-plugin/icon.png"
 }
