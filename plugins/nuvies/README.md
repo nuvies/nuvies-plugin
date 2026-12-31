@@ -20,7 +20,7 @@ Start a new conversation. Select Nuvies and ask what you can explore in VR. For 
 
 Install the plugin in your client or connect the Streamable HTTP server at https://nuvies.tv/mcp with OAuth. One connection is enough. Check the client and the redirect destination on nuvies.tv before allowing access. Use the creator account associated with the project. You can revoke a grant at https://nuvies.tv/studio?agents. Never paste credentials in a prompt.
 
-You can read, edit and test projects privately. Studio requests a separate confirmation for publication, removal and source sharing. New original versions start closed. In Creator studio, choose Allow extensions on a published original you own. Only do this if you can authorize reuse of every included file. Turning access off stops new extensions. Copies already downloaded and existing publications remain.
+You can read, edit and test projects privately. Studio requests a separate confirmation for publication, removal and source sharing. Studio preselects Allow extensions for new eligible originals and versions based on other works. Keep it selected only if you can authorize reuse of every included file. Review the setting at publication or change it later in Creator studio. Updates carry forward your last choice. Turning access off stops new extensions. Copies already downloaded and existing publications remain.
 
 The server edits the ZIP in Studio. File patches avoid transferring unchanged assets. MCP requests are limited to 1 MiB. The website accepts complete ZIPs up to 88 MiB. WebXR requires a compatible headset. An automated check cannot certify hardware behavior.
 
