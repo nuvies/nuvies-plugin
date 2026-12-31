@@ -1,0 +1,21 @@
+{
+  "name": "nuvies",
+  "version": "1.0.0",
+  "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie.",
+  "author": {
+    "name": "Diego ZoracKy"
+  },
+  "homepage": "https://nuvies.tv/plugin/",
+  "keywords": [
+    "nuvies",
+    "interactive",
+    "vr",
+    "webxr",
+    "creativity"
+  ],
+  "license": "UNLICENSED",
+  "displayName": "Nuvies",
+  "logo": "./assets/nuvies.svg",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

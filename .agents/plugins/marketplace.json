@@ -1,0 +1,20 @@
+{
+  "name": "nuvies-catalog",
+  "interface": {
+    "displayName": "Nuvies Catalog"
+  },
+  "plugins": [
+    {
+      "name": "nuvies",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nuvies"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "nuvies",
+  "version": "1.0.0",
+  "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie.",
+  "author": {
+    "name": "Diego ZoracKy",
+    "url": "https://nuvies.tv/plugin/"
+  },
+  "homepage": "https://nuvies.tv/plugin/",
+  "keywords": [
+    "nuvies",
+    "interactive",
+    "vr",
+    "webxr",
+    "creativity"
+  ],
+  "license": "UNLICENSED",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Nuvies",
+    "shortDescription": "Find and plan Nuvies",
+    "longDescription": "Explore the public catalog by topic, creator, device or interaction. Find VR experiences, compare what you can do in each work and open the original on Nuvies. Check which works you can extend, get the Studio package limits and plan a version that preserves credits. Two skills help you discover works and prepare a local ZIP when your client supports files. No sign-in is required. This connection cannot read private projects, upload or publish. Studio uploads require an invited creator account.",
+    "developerName": "Diego ZoracKy",
+    "category": "Creativity",
+    "capabilities": [
+      "Search Nuvies",
+      "Read public works",
+      "Plan an extension"
+    ],
+    "websiteURL": "https://nuvies.tv/plugin/",
+    "supportURL": "https://nuvies.tv/plugin/support/",
+    "privacyPolicyURL": "https://nuvies.tv/plugin/privacy/",
+    "termsOfServiceURL": "https://nuvies.tv/plugin/terms/",
+    "defaultPrompt": [
+      "What can I explore in VR on Nuvies?",
+      "Find a Nuvie about a rocket launch.",
+      "Which works by Jared Friedman can I extend on Nuvies?"
+    ],
+    "brandColor": "#F4470A",
+    "brandColorDark": "#FF714A",
+    "composerIcon": "./assets/nuvies-composer.svg",
+    "composerIconDark": "./assets/nuvies-composer-dark.svg",
+    "logo": "./assets/nuvies.svg",
+    "logoDark": "./assets/nuvies-dark.svg"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "release_notes": "First remote release. Search public works, inspect a Nuvie, check extension permissions and prepare an offline package. No account access or write operations."
+      }
+    }
+  }
+}

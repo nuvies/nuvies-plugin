@@ -1,0 +1,16 @@
+{
+  "name": "nuvies-catalog",
+  "metadata": {
+    "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie."
+  },
+  "owner": {
+    "name": "Diego ZoracKy"
+  },
+  "plugins": [
+    {
+      "name": "nuvies",
+      "source": "plugins/nuvies",
+      "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nuvies": {
+      "type": "http",
+      "url": "https://nuvies.tv/mcp"
+    }
+  }
+}
