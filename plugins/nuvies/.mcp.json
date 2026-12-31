@@ -1,8 +1,21 @@
 {
   "mcpServers": {
     "nuvies": {
-      "type": "http",
-      "url": "https://nuvies.tv/mcp"
+      "url": "https://nuvies.tv/mcp/studio",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://nuvies.tv/oauth/authorize",
+            "tokenUrl": "https://nuvies.tv/oauth/token",
+            "registrationUrl": "https://nuvies.tv/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      },
+      "type": "http"
     }
   }
 }

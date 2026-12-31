@@ -1,7 +1,7 @@
 {
   "name": "nuvies-catalog",
   "metadata": {
-    "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie."
+    "description": "Discover interactive works and create private, credited versions in Nuvies Studio."
   },
   "owner": {
     "name": "Diego ZoracKy"
@@ -10,8 +10,8 @@
     {
       "name": "nuvies-explorer",
       "source": "./plugins/nuvies",
-      "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie.",
-      "version": "1.0.1"
+      "description": "Discover interactive works and create private, credited versions in Nuvies Studio.",
+      "version": "1.1.0"
     }
   ]
 }

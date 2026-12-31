@@ -1,12 +1,12 @@
 {
   "name": "nuvies-explorer",
-  "version": "1.0.1",
-  "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie.",
+  "version": "1.1.0",
+  "description": "Discover interactive works and create private, credited versions in Nuvies Studio.",
   "author": {
     "name": "Diego ZoracKy",
     "url": "https://nuvies.tv/plugin/"
   },
-  "homepage": "https://nuvies.tv/plugin/",
+  "homepage": "https://nuvies.tv/studio-plugin/",
   "keywords": [
     "nuvies",
     "interactive",
@@ -16,6 +16,6 @@
   ],
   "repository": "https://github.com/nuvies/nuvies-plugin",
   "license": "MIT",
-  "privacyPolicyUrl": "https://nuvies.tv/plugin/privacy/",
+  "privacyPolicyUrl": "https://nuvies.tv/studio-plugin/#privacy",
   "icon": "./.claude-plugin/icon.png"
 }

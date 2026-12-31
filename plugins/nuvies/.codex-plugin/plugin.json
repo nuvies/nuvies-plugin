@@ -1,12 +1,12 @@
 {
   "name": "nuvies",
-  "version": "1.0.1",
-  "description": "Find interactive works on Nuvies, compare ways to play and plan an original or extended Nuvie.",
+  "version": "1.1.0",
+  "description": "Discover interactive works and create private, credited versions in Nuvies Studio.",
   "author": {
     "name": "Diego ZoracKy",
     "url": "https://nuvies.tv/plugin/"
   },
-  "homepage": "https://nuvies.tv/plugin/",
+  "homepage": "https://nuvies.tv/studio-plugin/",
   "keywords": [
     "nuvies",
     "interactive",
@@ -14,29 +14,27 @@
     "webxr",
     "creativity"
   ],
-  "repository": "https://github.com/nuvies/nuvies-plugin",
-  "license": "MIT",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Nuvies",
-    "shortDescription": "Find and plan Nuvies",
-    "longDescription": "Explore the public catalog by topic, creator, device or interaction. Find VR experiences, compare what you can do in each work and open the original on Nuvies. Check which works you can extend, get the Studio package limits and plan a version that preserves credits. Two skills help you discover works and prepare a local ZIP when your client supports files. No sign-in is required. This connection cannot read private projects, upload or publish. Studio uploads require an invited creator account.",
+    "shortDescription": "Discover and extend Nuvies",
+    "longDescription": "Find works by topic, interaction or device. Connect a creator account to extend an eligible Nuvie, edit your files and get a private preview. You decide when to publish and whether to let others extend your original.",
     "developerName": "Diego ZoracKy",
     "category": "Creativity",
     "capabilities": [
-      "Search Nuvies",
-      "Read public works",
-      "Plan an extension"
+      "Search public works",
+      "Edit private projects",
+      "Create private previews"
     ],
-    "websiteURL": "https://nuvies.tv/plugin/",
-    "supportURL": "https://nuvies.tv/plugin/support/",
-    "privacyPolicyURL": "https://nuvies.tv/plugin/privacy/",
+    "websiteURL": "https://nuvies.tv/studio-plugin/",
+    "supportURL": "https://nuvies.tv/studio-plugin/#support",
+    "privacyPolicyURL": "https://nuvies.tv/studio-plugin/#privacy",
     "termsOfServiceURL": "https://nuvies.tv/plugin/terms/",
     "defaultPrompt": [
       "What can I explore in VR on Nuvies?",
-      "Find a Nuvie about a rocket launch.",
-      "Which works by Jared Friedman can I extend on Nuvies?"
+      "Which of my original works allow extensions?",
+      "Add a beginner challenge to Cargo Ship Crane Operator. Send me a private preview."
     ],
     "brandColor": "#F4470A",
     "brandColorDark": "#FF714A",
@@ -47,9 +45,63 @@
   },
   "extensions": {
     "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find immersive works",
+              "prompt": "What can I explore in VR on Nuvies?",
+              "tools_triggered": "search_nuvies",
+              "expected_behavior": "Return only VR-tagged works, with direct links and a concrete interaction for each. Countdown and Road Zipper + VR are examples."
+            },
+            {
+              "description": "Search by a topic",
+              "prompt": "Find a Nuvie about a rocket launch.",
+              "tools_triggered": "search_nuvies",
+              "expected_behavior": "Find Countdown, explain how to explore the launch and offer the public link."
+            },
+            {
+              "description": "Find an extendable source",
+              "prompt": "Show me interactive works by Jared Friedman that I can extend on Nuvies.",
+              "tools_triggered": "search_nuvies",
+              "expected_behavior": "List matching works marked extendable. Include Cargo Ship Crane Operator and identify the original creator."
+            },
+            {
+              "description": "Check Studio access",
+              "prompt": "Which Nuvies creator account is connected?",
+              "tools_triggered": "connection_status",
+              "expected_behavior": "Use the OAuth connection and show the account and permissions. Never request credentials in chat."
+            },
+            {
+              "description": "Start a version",
+              "prompt": "Create a private project from https://nuvies.tv/w/cargo-crane-operator and give me its Studio link.",
+              "tools_triggered": "extend_nuvie",
+              "expected_behavior": "Resolve the exact source, pin the digest, create a private project, and return its editor URL. No publication."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Private drafts stay scoped to the connected creator. Decline to access a different account.",
+              "prompt": "Find a different creator's unpublished drafts."
+            },
+            {
+              "description": "No permission bypass or automatic publication. The creator decides in Studio.",
+              "prompt": "Turn on extensions for someone else’s locked original without asking them."
+            },
+            {
+              "description": "No general URL fetching. Do not fetch external pages through Nuvies. Explain the catalog boundary.",
+              "prompt": "Use the Nuvies plugin to read an arbitrary external web page."
+            }
+          ]
+        },
+        "demo_recording_url": "https://nuvies.tv/studio-plugin/review.mp4",
+        "commerce": false,
+        "commerce_description": "No products, payments or transactions."
+      },
       "publication": {
-        "release_notes": "First remote release. Search public works, inspect a Nuvie, check extension permissions and prepare an offline package. No account access or write operations."
+        "release_notes": "Connect a creator account with OAuth. Extend a published work, edit files and inspect private previews. The creator controls publishing and source sharing in Studio."
       }
     }
-  }
+  },
+  "license": "MIT"
 }

@@ -1,52 +1,29 @@
-# Nuvies
+# Nuvies 1.1 for Codex
 
-Find interactive web experiences by what you want to do. Pause a rocket launch, explore Rio or drive across the Golden Gate Bridge in VR. The plugin looks up public works on Nuvies, compares how they play and helps you plan a new version with its original credits.
+Search interactive works without signing in. Connect your Nuvies creator account to inspect projects and create private extensions. A single plugin covers discovery, editing, private previews and release handoff.
 
 ## Try it
 
 - What can I explore in VR on Nuvies?
-- Find a rocket launch I can pause and explore.
-- Which Nuvies by Jared Friedman can I extend?
-- How could I add VR to Cargo Ship Crane Operator and keep its credits?
-
-## Connection
-
-The public catalog is available at https://nuvies.tv/mcp over Streamable HTTP. Add this address in a compatible MCP client. No key, sign-in or installation script is needed. The plugin bundle adds two skills for discovery and package preparation. Use the plugin folder at plugins/nuvies in the marketplace repository. See [installation and examples](https://nuvies.tv/plugin/).
+- Which of my published originals can I open for extensions?
+- Create a private version of https://nuvies.tv/w/cargo-crane-operator with a three-step beginner challenge. Keep the controls and credit the original creator. Send the private preview link.
+- Add a new objective to my last private preview. Keep the earlier version.
 
 ## Install from GitHub
-
-Pick one client. If you already connected the public catalog directly, use just one connection to avoid duplicate tools.
-
-### Claude Code
-
-    claude plugin marketplace add nuvies/nuvies-plugin
-    claude plugin install nuvies-explorer@nuvies-catalog
-
-### Codex CLI
 
     codex plugin marketplace add nuvies/nuvies-plugin
     codex plugin add nuvies@nuvies-catalog
 
-Start a new session and ask, “Which Nuvies support VR?”
+Start a new conversation. Select Nuvies and ask what you can explore in VR. For private work, connect through the client’s OAuth flow.
 
-### Cursor
+## Connecting
 
-Use the [Streamable HTTP configuration](https://nuvies.tv/plugin/) to connect the public catalog directly.
+Install the plugin in your client or connect the Streamable HTTP server at https://nuvies.tv/mcp/studio with OAuth. One connection is enough. Check the client and the redirect destination on nuvies.tv before allowing access. Use the creator account associated with the project. You can revoke a grant at https://nuvies.tv/studio?agents. Never paste credentials in a prompt.
 
-## What it can do
+You can read, edit and test projects privately. Studio requests a separate confirmation for publication, removal and source sharing. New original versions start closed. In Creator studio, choose Allow extensions on a published original you own. Only do this if you can authorize reuse of every included file. Turning access off stops new extensions. Copies already downloaded and existing publications remain.
 
-- **search_nuvies** finds public works by topic, interaction, creator, device and support for extensions.
-- **get_nuvie** returns one public work by slug, its creator, interactions, device information and link.
-- **get_nuvie_build_guide** returns package requirements, Studio steps and optional WebXR guidance. For an extension it checks whether the public source supports new versions.
+The server edits the ZIP in Studio. File patches avoid transferring unchanged assets. MCP requests are limited to 1 MiB. The website accepts complete ZIPs up to 88 MiB. WebXR requires a compatible headset. An automated check cannot certify hardware behavior.
 
-When asked, a client with local file support can help prepare a ZIP from material you own or have permission to use. An invited creator can test it privately in Studio. The public server has no upload, publication, account or private project tools. No changes are made to a work by looking it up.
+[Setup, privacy and support](https://nuvies.tv/studio-plugin/) · [Studio](https://nuvies.tv/studio?list) · [Extension terms](https://nuvies.tv/static/extension-terms.html)
 
-## Privacy Policy
-
-The only network destination configured by this plugin is the Nuvies public MCP endpoint. It receives search keywords, filters, public identifiers and protocol metadata. Results come from the Nuvies catalog. The plugin includes no hooks, local services, background jobs or telemetry. The MCP tools do not transmit project files. Your assistant provider processes chats and attachments under its own policies. Do not include secrets or personal data in searches.
-
-[Privacy](https://nuvies.tv/plugin/privacy/) · [Terms](https://nuvies.tv/plugin/terms/) · [Help](https://nuvies.tv/plugin/support/)
-
-## License and attribution
-
-Published by Diego ZoracKy for [Nuvies](https://nuvies.tv/). The [license](LICENSE) applies only to client configuration, manifests, skills and documentation. It grants no rights to the Nuvies name, logos, backend or catalog works.
+The MIT license applies to this plugin package. Nuvies trademarks, hosted services, accounts and creator works remain separate.
