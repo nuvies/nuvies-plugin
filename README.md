@@ -47,4 +47,6 @@ The only network destination configured by this plugin is the Nuvies public MCP 
 
 [Privacy](https://nuvies.tv/plugin/privacy/) · [Terms](https://nuvies.tv/plugin/terms/) · [Help](https://nuvies.tv/plugin/support/)
 
-Published by Diego ZoracKy for [Nuvies](https://nuvies.tv/). The package license applies only to client configuration, instructions and documentation. It grants no rights to the Nuvies name, logos, backend or catalog works.
+## License and attribution
+
+Published by Diego ZoracKy for [Nuvies](https://nuvies.tv/). The [license](LICENSE) applies only to client configuration, manifests, skills and documentation. It grants no rights to the Nuvies name, logos, backend or catalog works.
